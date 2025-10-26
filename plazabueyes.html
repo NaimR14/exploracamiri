@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      plaza de los bueyes
+    </title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="css/templatemo-style.css">
+
+</head>
+<body>
+
+    <div id="loader-wrapper">
+        <div id="loader"></div>
+
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+
+    </div>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                 <img src="img/logo3.png" alt="mi logo" width="50" height="50">
+                Explora Camiri
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link nav-link-1 active" aria-current="page" href="index.html">Lugares turisticos</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link nav-link-3" href="about.html">Acerca de</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-link-4" href="contact.html">Contactanos</a>
+                </li>
+            </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="tm-hero d-flex justify-content-center align-items-center" data-parallax="scroll" data-image-src="img/fondo4.jpg">
+<img src="img/logo3.png" alt="mi logo" width="200" height="200">
+    </div>
+    <style>
+        .carousel {
+      position: relative;
+      width: 100%;
+      height: 450px;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    .carousel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+    }
+
+    .carousel img.active {
+      opacity: 1;
+    }
+     .back-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background-color: #009999;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    .back-btn:hover {
+      background-color: #009999d0;
+      transform: scale(1.05);
+    }
+</style> 
+
+    
+
+    <div class="container-fluid tm-container-content tm-mt-60">
+        <div class="row mb-4">
+            <h2 class="col-12 tm-text-primary">Plazuela de los Bueyes </h2>
+        </div>
+        <div class="row tm-mb-90">            
+            <div class="col-xl-8 col-lg-7 col-md-6 col-sm-12">
+           <div class="carousel">
+      <img src="img/bueyes.jpeg" class="active" alt="0">
+      <img src="img/bueyes1.jfif" alt="1">
+      <img src="img/bueyes3.jfif" alt="2">
+      
+
+    </div>
+
+   <script>
+    let currentIndex = 0;
+    const images = document.querySelectorAll(".carousel img");
+
+    function showNextImage() {
+      images[currentIndex].classList.remove("active");
+      currentIndex = (currentIndex + 1) % images.length;
+      images[currentIndex].classList.add("active");
+    }
+
+    setInterval(showNextImage, 4000); 
+  </script>
+               
+            </div>
+            <div class="col-xl-4 col-lg-5 col-md-6 col-sm-12">
+                <div class="tm-bg-gray tm-video-details">
+                    <p class="mb-4">
+                        La Plazuela de los bueyes, ubicada en el Barrio Obrero de Camiri, es un espacio de encuentro y recreación que combina historia, arte y tradición. Su principal atractivo es el Monumento El Trapiche, obra de los reconocidos escultores Mario Téllez y Néstor Rivera, que fue inaugurado el 24 de septiembre de 1976.
+
+Este monumento es un símbolo de la identidad cultural y del esfuerzo colectivo de la comunidad, representando la importancia del trabajo y la tradición local. La plazuela es un lugar ideal para paseos tranquilos, actividades al aire libre y para apreciar el arte que forma parte de la historia de Camiri.
+
+Visitar la Plazuela de los bueyes es una oportunidad para conectar con la cultura y el legado artístico de la ciudad, mientras se disfruta de un espacio abierto y lleno de significado para estudiantes, vecinos y turistas por igual.
+                   
+                    <div class="mb-4">
+                        <h3 class="tm-text-gray-dark mb-3">Ubicación</h3>
+                        
+                        <div class="mapouter mb-4">
+                            <div class="gmap-canvas" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                                <iframe id="gmap-canvas"
+                                    src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3748.128780437937!2d-63.5233210333435!3d-20.04504794173136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjDCsDAyJzQxLjYiUyA2M8KwMzEnMTkuMSJX!5e0!3m2!1ses-419!2sbo!4v1761449466534!5m2!1ses-419!2sbo" 
+                                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row mb-4">
+            <h2 class="col-12 tm-text-primary">
+                Lugares turisticos
+            </h2>
+        </div>
+        <div class="row mb-3 tm-gallery">
+            <style>
+            
+            .tm-gallery .effect-ming img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+            }
+            </style>
+
+             <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mb-5">
+            <a href="museo.html" class="d-block" role="button" aria-label="Museo Histórico Militar">
+                <figure class="effect-ming tm-video-item">
+                <img src="img/museo.jpeg" alt="Museo Histórico Militar" class="img-fluid">
+                <figcaption class="d-flex align-items-center justify-content-center">
+                    <h2>Casino Militar</h2>
+                </figcaption>
+                </figure>
+            </a>
+            <div class="d-flex justify-content-between tm-text-gray">
+                <h2>Casino Militar</h2>
+            </div>
+            </div>
+
+             <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mb-5">
+            <a href="chorro.html" class="d-block" role="button" aria-label="Chorro de Camiri">
+                <figure class="effect-ming tm-video-item">
+                <img src="img/Chorro.webp" alt="Chorro de Camiri" class="img-fluid">
+                <figcaption class="d-flex align-items-center justify-content-center">
+                    <h2>Chorro de Camiri</h2>
+                </figcaption>
+                </figure>
+            </a>
+            <div class="d-flex justify-content-between tm-text-gray">
+                <h2>Chorro de Camiri</h2>
+            </div>
+            </div>
+
+             <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mb-5">
+            <a href="catedral.html" class="d-block" role="button" aria-label="Catedral de Camiri">
+                <figure class="effect-ming tm-video-item">
+                <img src="img/catedral.jpeg" alt="Catedral de Camiri" class="img-fluid">
+                <figcaption class="d-flex align-items-center justify-content-center">
+                    <h2>Catedral de Camiri</h2>
+                </figcaption>
+                </figure>
+            </a>
+            <div class="d-flex justify-content-between tm-text-gray">
+                <h2>Catedral de Camiri</h2>
+            </div>
+            </div>
+
+             <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mb-5">
+            <a href="mirador.html" class="d-block" role="button" aria-label="Mirador de San Jose">
+                <figure class="effect-ming tm-video-item">
+                <img src="img/mirador.webp" alt="Mirador de San Jose" class="img-fluid">
+                <figcaption class="d-flex align-items-center justify-content-center">
+                    <h2>Mirador de San Jose</h2>
+                </figcaption>
+                </figure>
+            </a>
+            <div class="d-flex justify-content-between tm-text-gray">
+                <h2>Mirador de San Jose</h2>
+            </div>
+            </div>
+
+
+            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mb-5">
+            <figure class="effect-ming tm-video-item">
+                <img src="img/pviejo7.jpg" alt="Image" class="img-fluid">
+                <figcaption class="d-flex align-items-center justify-content-center">
+                <h2>Puente Viejo</h2>
+                <a href="puenteviejo.html">View more</a>
+                </figcaption>                    
+            </figure>
+            <div class="d-flex justify-content-between tm-text-gray">
+                <h2>Puente Viejo</h2>
+            </div>
+            </div>
+
+            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mb-5">
+            <figure class="effect-ming tm-video-item">
+                <img src="img/francisco2.webp" alt="Image" class="img-fluid">
+                <figcaption class="d-flex align-items-center justify-content-center">
+                <h2>Mirador San Francisco de Asis</h2>
+                <a href="miradorsanfrancisco.html">View more</a>
+                </figcaption>                    
+            </figure>
+            <div class="d-flex justify-content-between tm-text-gray">
+                <h2>Mirador San Francisco de Asis</h2>
+            </div>
+            </div>
+
+            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mb-5">
+            <figure class="effect-ming tm-video-item">
+                <img src="img/soldadodesconocido1.webp" alt="Image" class="img-fluid">
+                <figcaption class="d-flex align-items-center justify-content-center">
+                <h2>Monumento al Soldado Desconocido</h2>
+                <a href="soldadodesconocido.html">View more</a>
+                </figcaption>                    
+            </figure>
+            <div class="d-flex justify-content-between tm-text-gray">
+                <h2>Monumento al Soldado Desconocido</h2>
+            </div>
+            </div>
+
+            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 mb-5">
+            <figure class="effect-ming tm-video-item">
+                <img src="img/miradorcruz1.jpeg" alt="Image" class="img-fluid">
+                <figcaption class="d-flex align-items-center justify-content-center">
+                <h2>Mirador de la Cruz</h2>
+                <a href="miradorcruz.html">View more</a>
+                </figcaption>                    
+            </figure>
+            <div class="d-flex justify-content-between tm-text-gray">
+                <h2>Mirador de la Cruz</h2>
+            </div>
+            </div>        
+        </div> 
+    </div> 
+
+ 
+
+    <footer class="tm-bg-gray pt-5 pb-3 tm-text-gray tm-footer">
+        <div class="container-fluid tm-container-small">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 col-12 px-5 mb-5">
+                    <h3 class="tm-text-primary mb-4 tm-footer-title">Acerca de Explora Camiri</h3>
+                    <p>Explora Camiri es un proyecto humanístico que busca promover y dar a conocer los atractivos turísticos de la región de Camiri, Bolivia. A través de esta plataforma, invitamos a todos a descubrir la belleza y riqueza cultural de nuestra tierra.</p>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 col-12 px-5 mb-5">
+                    <h3 class="tm-text-primary mb-4 tm-footer-title">Nuestros Enlaces</h3>
+                    <ul class="tm-footer-links pl-0">
+                        <li><a href="#">Publicidad</a></li>
+                        <li><a href="#">Soporte</a></li>
+                        <li><a href="#">Nuestra Empresa</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 col-12 px-5 mb-5">
+                    <ul class="tm-social-links d-flex justify-content-end pl-0 mb-5">
+                        <li class="mb-2"><a href="https://facebook.com"><i class="fab fa-facebook"></i></a></li>
+                        <li class="mb-2"><a href="https://twitter.com"><i class="fab fa-twitter"></i></a></li>
+                        <li class="mb-2"><a href="https://www.instagram.com/rzx_.naim.iyw?igsh=bnBpeDZkd2VyZjE5"><i class="fab fa-instagram"></i></a></li>
+                        <li class="mb-2"><a href="https://pinterest.com"><i class="fab fa-pinterest"></i></a></li>
+                    </ul>
+                    
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 col-md-7 col-12 px-5 mb-3">
+                    <p class="tm-text-gray">Proyecto Humanistico Explora Camiri</p>
+                </div>
+                <div class="col-lg-4 col-md-5 col-12 px-5 text-right">
+                    © 2025 Desarrollado por <a href="https://www.instagram.com/rzx_.naim.iyw?igsh=bnBpeDZkd2VyZjE5" class="tm-text-gray" rel="sponsored" target="_parent"> Iván Naim Ruiz Yebara</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/plugins.js"></script>
+    <script>
+        $(window).on("load", function() {
+            $('body').addClass('loaded');
+        });
+    </script>
+</body>
+</html>
